@@ -1,0 +1,4 @@
+speaker,speaking_time_s,share_of_speech,n_turns,n_words,mean_turn_s
+SPEAKER_01,605.4,0.543,1,1764,605.4
+SPEAKER_02,321.5,0.288,5,718,64.3
+SPEAKER_00,187.6,0.168,2,272,93.8

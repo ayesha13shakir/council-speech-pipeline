@@ -1,0 +1,12 @@
+turn_id,speaker,start,end,n_words,debito fuori bilancio,disavanzo,dissesto,riequilibrio,squilibrio,deficit,anticipazione di tesoreria,sentenza sfavorevole,sfiducia,dimissioni,commissariamento,scioglimento,crisi,fiscal_terms,political_terms,distress_terms
+1,SPEAKER_02,17.01,205.22,439,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2,UNATTRIBUTED,205.22,206.22,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+3,SPEAKER_02,206.22,293.76,195,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+4,SPEAKER_00,300.32,480.35,250,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+5,SPEAKER_02,480.35,484.99,11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+6,SPEAKER_01,487.22,1113.08,1764,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+7,UNATTRIBUTED,1113.08,1139.58,14,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+8,SPEAKER_02,1139.58,1184.08,71,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+9,UNATTRIBUTED,1184.08,1187.96,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+10,SPEAKER_02,1187.96,1188.96,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+11,SPEAKER_00,1188.96,1199.9,22,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

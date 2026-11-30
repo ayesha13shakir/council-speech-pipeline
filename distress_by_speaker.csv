@@ -1,0 +1,4 @@
+speaker,n_words,fiscal_terms,political_terms,distress_terms,distress_per_1000_words
+SPEAKER_00,272,0,0,0,0.0
+SPEAKER_01,1764,0,0,0,0.0
+SPEAKER_02,718,0,0,0,0.0
