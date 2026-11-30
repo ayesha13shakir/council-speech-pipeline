@@ -1,0 +1,7 @@
+output/
+*.wav
+*.mp3
+*.mp4
+*.m4a
+__pycache__/
+.pytest_cache/
