@@ -2,9 +2,24 @@
 
 from __future__ import annotations
 
+import wave
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
+
+
+def load_wav(path: Path) -> np.ndarray:
+    """Read the 16 kHz mono 16-bit WAV made in step 1 as float32 samples.
+
+    Passing the samples (not the file path) to Whisper avoids its own audio
+    decoder, which can fail on some Python versions.
+    """
+    with wave.open(str(path), "rb") as w:
+        if w.getframerate() != 16000 or w.getnchannels() != 1 or w.getsampwidth() != 2:
+            raise ValueError(f"{path} must be 16 kHz mono 16-bit WAV")
+        frames = w.readframes(w.getnframes())
+    return np.frombuffer(frames, dtype=np.int16).astype(np.float32) / 32768.0
 
 
 def load_model(size: str = "large-v3", device: str = "auto"):
@@ -26,7 +41,7 @@ def run(model, wav: Path, task: str = "transcribe", language: str | None = None)
     task="transcribe" keeps the original language; task="translate" outputs English.
     """
     segments, info = model.transcribe(
-        str(wav), task=task, language=language, beam_size=5, vad_filter=True,
+        load_wav(wav), task=task, language=language, beam_size=5, vad_filter=True,
     )
     rows = [
         {

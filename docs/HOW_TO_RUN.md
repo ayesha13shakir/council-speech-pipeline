@@ -8,15 +8,17 @@ Total time: about 1 hour the first time.
 2. **Hugging Face**: create a free account at huggingface.co.
    - Open https://huggingface.co/pyannote/segmentation-3.0 and click **Agree and access**.
    - Open https://huggingface.co/pyannote/speaker-diarization-3.1 and click **Agree and access**.
+   - Open https://huggingface.co/pyannote/speaker-diarization-community-1 and click **Agree and access** (newer pyannote versions need it).
    - Go to https://huggingface.co/settings/tokens, click **Create new token**, type **Read**, and copy it. Keep it private.
 
 ## B. Get a recording (10 minutes)
 
-Use a recording the council publishes itself. For Bologna, sessions are kept in the City Council's online virtual room on the Comune di Bologna website. Any other city's official council recording also works (many councils stream on their official YouTube channel).
+Use a recording the council publishes itself.
 
-- Choose a session where several people speak (e.g. a debate, not a ceremony).
-- Note the **date** and the **link to the official page**.
-- Either download the file, or copy the link of the recording.
+- **Bologna:** sessions are on the City Council's Digital for Democracy platform (https://www.digital4democracy.com/seduteonline/bologna/), with an **Outline** tab listing every speech (start time, length, speaker). The notebook is already set to the 23 November 2026 session; for another session, open its page, view the page source, and copy the `.m3u8` or `.mp4` link into `VIDEO` in cell 4.
+- **YouTube:** YouTube blocks downloads from Colab ("Sign in to confirm you're not a bot"), so use the council's own platform, or download the file from the council's official page and upload it (leave `VIDEO` empty).
+- Choose a part where several people speak, and note where it starts in the full recording (`START`, in seconds).
+- If the platform has a speaker outline, save it as `official_outline.csv` (columns `start,length,speaker`) to validate the speaker labels with `validate_outline.py`.
 
 ## C. Run it (20-30 minutes)
 
@@ -42,5 +44,8 @@ Use a recording the council publishes itself. For Bologna, sessions are kept in 
 |---|---|
 | `Could not load pyannote/...` or 401/403 | Accept both model pages (step A2) and check the token |
 | `CUDA out of memory` | Use a shorter `DURATION_SECONDS` (e.g. 600) |
+| `libcublas.so.12 is not found` | Run cell 2 again (it installs the CUDA 12 libraries Whisper needs) |
+| `GatedRepoError` / `403` | Accept the conditions on all three pyannote model pages (step A2) |
+| "Sign in to confirm you're not a bot" | YouTube blocks Colab: use the council's own platform or upload a file |
 | yt-dlp download error | Download the recording yourself and upload the file instead |
 | Very slow | Check that the runtime is **T4 GPU**, not CPU |

@@ -7,6 +7,7 @@ import pandas as pd
 import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from council_pipeline import align, export, indicators  # noqa: E402
 
@@ -119,3 +120,19 @@ def test_distress_by_turn_and_summary():
     assert meeting["fiscal_terms"] == 2 and meeting["political_terms"] == 2
     assert meeting["turns_with_distress_terms"] == 3
     assert meeting["term_counts"] == {"debito fuori bilancio": 1, "disavanzo": 1, "sfiducia": 1, "crisi": 1}
+
+
+# ---- validation against an official outline ---------------------------------
+import validate_outline  # noqa: E402
+
+
+def test_validate_outline(tmp_path):
+    outline = tmp_path / "o.csv"
+    outline.write_text("start,length,speaker\n00:00:10,00:00:20,A\n00:00:30,00:00:20,B\n")
+    o = validate_outline.load_outline(outline, clip_start=10, clip_length=40)
+    assert list(o["start_s"]) == [0, 20] and list(o["end_s"]) == [20, 40]
+    seg = pd.DataFrame({"start": [0, 20, 30], "end": [20, 30, 40],
+                        "speaker": ["SPEAKER_00", "SPEAKER_01", "SPEAKER_00"]})
+    summary, table, mapping = validate_outline.validate(seg, o)
+    assert mapping == {"SPEAKER_00": "A", "SPEAKER_01": "B"}
+    assert summary["speaker_agreement"] == 0.75   # 30 of 40 s agree

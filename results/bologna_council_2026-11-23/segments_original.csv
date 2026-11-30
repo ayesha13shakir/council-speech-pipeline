@@ -1,0 +1,246 @@
+start,end,text,avg_logprob,no_speech_prob,speaker,speaker_overlap_share
+17.01,24.49,"a tutti e tutti, saluto le autorità presenti. Ci troviamo, come sapete, oggi qui riuniti",-0.055,0.158,SPEAKER_02,0.826
+24.49,31.81,"per un consiglio solenne, come tutti gli anni, dedicato alla giornata internazionale per",-0.055,0.158,SPEAKER_02,0.811
+31.81,38.91,i diritti dell'infanzia e dell'adolescenza. Sin dall'inizio di questo incarico del nostro,-0.055,0.158,SPEAKER_02,0.811
+38.91,46.49,mandato abbiamo avvertito l'esigenza di dedicare l'impegno del mandato alle giovani generazioni,-0.055,0.158,SPEAKER_02,0.858
+46.49,52.05,"che sono il nostro futuro. Nel 2023 si è infatti svolta un'istruttoria pubblica, faccio",-0.027,0.0,SPEAKER_02,1.0
+52.05,57.09,"un breve scurso di quello che abbiamo fatto, sui diritti dell'infanzia e dell'adolescenza",-0.027,0.0,SPEAKER_02,0.907
+57.09,64.97,per intercettare i bisogni emergenti ai quali rispondere con nuove strategie. Sempre nel,-0.027,0.0,SPEAKER_02,0.714
+64.97,71.95,"2023 è stato ripubblicato un libretto, un libretto pensato per le ragazze e i ragazzi",-0.027,0.0,SPEAKER_02,0.921
+71.95,75.31,delle scuole secondarie di primo e secondo grado.,-0.027,0.0,SPEAKER_02,0.86
+76.49,83.01,"Quest'anno abbiamo pubblicato un altro opuscolo, il Consiglio Comunale e le scoperte di Leone",-0.094,0.02,SPEAKER_02,0.883
+83.01,92.85,"tra copolavori e regole. È un libro che nasce dall'esperienza del primo volume, ne riprende",-0.094,0.02,SPEAKER_02,0.968
+92.85,98.71,"il filo conduttore, ma questa volta è stato pensato e scritto e illustrato per una fascia",-0.094,0.02,SPEAKER_02,0.916
+98.71,105.71,di età inferiore. Per il contributo fattivo ringrazio lo Stato del Consiglio.,-0.094,0.02,SPEAKER_02,0.857
+106.49,113.95,È la direttrice dello staff. Tra le righe dei testi cosa abbiamo fatto? Abbiamo cercato,-0.137,0.261,SPEAKER_02,0.894
+113.95,120.35,di raccontare alle bambine e ai bambini di quarta e quinta primaria che la democrazia,-0.137,0.261,SPEAKER_02,1.0
+120.35,127.09,custodisce una storia affascinante di cui loro stessi possono diventare protagonisti.,-0.137,0.261,SPEAKER_02,0.912
+127.09,132.77,"E protagonisti in realtà lo sono diventati davvero. Una classe della scuola bolognese,",-0.137,0.261,SPEAKER_02,0.826
+132.85,136.29,"le Monte Rumici, si è prestata a comunicare.",-0.137,0.261,SPEAKER_02,0.837
+136.49,147.29,"Il complesso progetto del libro prevedeva infatti che fosse scritto, illustrato, ma",-0.101,0.342,SPEAKER_02,0.919
+147.29,153.93,anche revisionato a più mani e con differenti professionalità. Al termine della lettura,-0.101,0.342,SPEAKER_02,0.919
+153.93,158.93,"si sono espressi impreziosi consigli, hanno dato davvero un fattivo contributo, subito",-0.101,0.342,SPEAKER_02,1.0
+158.93,164.57,accolti e messi in pratica da chi ha curato il volume. Una volta ultimato il libro è,-0.101,0.342,SPEAKER_02,0.817
+166.49,173.69,"stato pubblicato in una biblioteca di quartiere, dove le insegnanti del territorio hanno potuto",-0.231,0.09,SPEAKER_02,0.789
+173.69,179.61,conoscere l'opera e i relativi strumenti didattici per utilizzarli nelle proprie classi.,-0.231,0.09,SPEAKER_02,1.0
+179.67,188.56,"Con il libro abbiamo aperto le porte del Palazzo Comunale, potremmo dirlo tranquillamente.",-0.231,0.09,SPEAKER_02,0.918
+188.56,196.98,Attraverso le dimensioni del racconto abbiamo mostrato da vicino il luogo in cui nascono,-0.231,0.09,SPEAKER_02,0.882
+196.98,198.2,e prendono vita le bambine.,-0.231,0.09,SPEAKER_02,1.0
+198.22,199.22,"Il libro è stato pubblicato in una biblioteca di quartiere, dove le insegnanti del territorio",-0.15,0.036,SPEAKER_02,1.0
+199.22,200.22,hanno potuto conoscere l'opera e i relativi strumenti didattici per utilizzare le bambine.,-0.15,0.036,SPEAKER_02,0.97
+200.22,201.22,"Con il libro abbiamo aperto le porte del Palazzo Comunale, potremmo dirlo tranquillamente.",-0.15,0.036,SPEAKER_02,0.33
+201.22,202.22,Attraverso le dimensioni del racconto abbiamo mostrato da vicino il luogo in cui nascono,-0.15,0.036,SPEAKER_02,1.0
+202.22,203.22,e prendono vita le bambine. Attraverso le dimensioni del racconto abbiamo mostrato da vicino il,-0.15,0.036,SPEAKER_02,1.0
+203.22,204.22,luogo in cui nascono e prendono vita le bambine.,-0.15,0.036,SPEAKER_02,1.0
+204.22,205.22,Attraverso le dimensioni del racconto abbiamo mostrato da vicino il luogo in cui nascono,-0.15,0.036,SPEAKER_02,1.0
+205.22,206.22,e prendono vita le bambine.,-0.15,0.036,UNATTRIBUTED,0.23
+206.22,207.22,"Lo abbiamo fatto ascoltando i lettori, a cui il messaggio era indirizzato.",-0.15,0.036,SPEAKER_02,1.0
+207.24,211.78,"Questo ragione, nella giornata internazionale per i diritti dell'infanzia e dell'adolescenza,",-0.34,0.175,SPEAKER_02,1.0
+211.78,215.44,"assume, a nostro parere, un particolare significato.",-0.34,0.175,SPEAKER_02,0.948
+215.44,222.12,Ascoltare davvero la voce delle bambine e dei bambini del Montirumici ci ha ricordato,-0.34,0.175,SPEAKER_02,0.813
+222.12,228.32,"una lezione, una lezione importante, una lezione fondamentale, cioè che la partecipazione",-0.34,0.175,SPEAKER_02,0.85
+228.32,234.92,"non è una concessione ma un diritto da esercitare, sempre e comunque e soprattutto esercitare",-0.34,0.175,SPEAKER_02,0.965
+234.92,235.92,nel presente.,-0.34,0.175,SPEAKER_02,0.92
+235.92,236.92,"La partecipazione non è una concessione, ma un diritto da esercitare sempre e comunque",-0.34,0.175,SPEAKER_02,0.42
+236.92,242.86,su questa postura necessaria si innesta il prezioso contributo della professoressa Silvia,-0.042,0.03,SPEAKER_02,0.929
+242.86,249.2,"De Mozzi, docente di pedagogia generale che è qua accanto a me e sociale presso l'Università",-0.042,0.03,SPEAKER_02,0.888
+249.2,255.92,di Bologna. Alla professoressa De Mozzi abbiamo chiesto di aiutarci a riflettere su quale,-0.042,0.03,SPEAKER_02,0.845
+255.92,262.86,"sguardo noi adulti dobbiamo indossare per conoscere bambine, bambini e adolescenti che",-0.042,0.03,SPEAKER_02,0.925
+262.86,268.62,"sono soggetti attivi, quindi conoscerli e interessarci a loro come soggetti attivi,",-0.087,0.001,SPEAKER_02,1.0
+268.74,276.94,"interlocutori e portatori di idee, istanze e domande essenziali per la vita democratica",-0.087,0.001,SPEAKER_02,0.822
+276.94,287.88,che nascono dalla nostra città. Ora intanto ringrazio ancora la professoressa Silvia De,-0.087,0.001,SPEAKER_02,0.831
+287.88,293.76,"Mozzi e lascio la parola per primo all'assessore Daniele Ara, che ringrazio per il suo contributo.",-0.087,0.001,SPEAKER_02,1.0
+300.32,302.3,"Grazie, grazie Presidente.",-0.087,0.001,SPEAKER_00,0.879
+302.44,302.56,Grazie a tutti.,-0.087,0.001,SPEAKER_00,1.0
+302.56,302.58,Grazie a tutti.,-0.087,0.001,SPEAKER_00,1.0
+302.58,306.86,"Benvenuto a tutti e a tutti, alle autorità presenti, ai consiglieri e alle consigliere.",-0.096,0.076,SPEAKER_00,1.0
+307.86,315.16,Veramente due parole per dire che la nostra città ovviamente celebra questi momenti non,-0.096,0.076,SPEAKER_00,0.879
+315.16,321.38,"come una formalità, ma credo che si possa dire che la città è impegnata ogni giorno,",-0.096,0.076,SPEAKER_00,0.949
+321.46,330.15,"è discuta ogni giorno di educazione, cercando di integrare al massimo il sociale, il culturale,",-0.096,0.076,SPEAKER_00,0.864
+330.15,334.93,"soprattutto con la partecipazione. Credo che questo sia stato un mandato molto importante,",-0.096,0.076,SPEAKER_00,0.904
+334.93,341.93,"anche nel lavoro all'interno dei nostri contesti educativi, per far sì che in un quadro demografico",-0.06,0.017,SPEAKER_00,0.853
+342.83,350.61,"calante, dove sappiamo che nelle società occidentali diminuiscono i minori, i giovani, pur in questo",-0.06,0.017,SPEAKER_00,0.865
+350.61,355.35,"quadro, insomma, porre sempre l'attenzione alla tematica dell'infanzia e dell'adolescenza",-0.06,0.017,SPEAKER_00,0.992
+355.35,368.3,"per costruire cittadinanza, cittadinanza tradizionale, ma anche nuova cittadinanza, per confermare",-0.06,0.017,SPEAKER_00,0.875
+368.3,370.8,quanto per noi sia importante.,-0.06,0.017,SPEAKER_00,1.0
+371.94,379.24,"Ragionare su tutto il sistema 018, con tanti interventi di cui parliamo, anche all'interno",-0.147,0.028,SPEAKER_00,0.87
+379.24,385.14,"delle commissioni del Consiglio Comunale, in tanto occasione anche alla città. E questa",-0.147,0.028,SPEAKER_00,0.881
+385.14,404.42,"nostra attenzione, ovviamente, alla nostra città, alle tematiche, siamo attenti alle",-0.147,0.028,SPEAKER_00,0.927
+404.42,415.72,"dinamiche del mondo e l'infanzia ancora, non le sto a citare ovviamente, ma le guerre,",-0.147,0.028,SPEAKER_00,0.962
+415.72,422.81,"le carestie, le immigrazioni, che vedono sempre i bambini e le bambine, le prime tragedie",-0.147,0.028,SPEAKER_00,0.962
+422.81,422.91,di cittadinanza.,-0.147,0.028,SPEAKER_00,1.0
+422.93,432.63,"In tutto questo, ovviamente, questa giornata che si celebra dal 1989, quando fu adottata",-0.13,0.004,SPEAKER_00,0.865
+432.63,439.59,"la Convenzione, insomma, è una giornata che vogliamo ogni anno celebrare, ricordandoci",-0.13,0.004,SPEAKER_00,0.944
+439.59,471.44,"sempre che ogni giorno abbiamo degli elementi di discussione, anche innovazione. Grazie,",-0.13,0.004,SPEAKER_00,0.958
+471.5,480.35,grazie anche al Sessore.,-0.13,0.004,SPEAKER_00,0.729
+480.35,484.99,"Grazie, Assessore. Ora la parola alla Professoressa Silvia De Mozzi, prego.",-0.13,0.004,SPEAKER_02,1.0
+487.22,487.7,Grazie.,-0.13,0.004,SPEAKER_01,0.979
+488.14,496.91,"Presidente, signor Sindaco, consiglieri, consigliere, presenti tutti, grazie per l'invito e invitando",-0.13,0.004,SPEAKER_01,0.764
+496.93,501.91,una pedagogista per il riconoscimento che date alla mia disciplina. Parlerò come docente,-0.046,0.026,SPEAKER_01,0.867
+501.91,505.13,"del Dipartimento di Scienze dell'Educazione, appunto, dell'Università di Bologna, di cui",-0.046,0.026,SPEAKER_01,1.0
+505.13,510.19,"porto i saluti, anche nel nome della mia direttrice, Professoressa Ira Vannini. Sono una studiosa",-0.046,0.026,SPEAKER_01,0.883
+510.19,515.29,"tra le varie cose di diritti dell'infanzia e da questo posizionamento prendono voce,",-0.046,0.026,SPEAKER_01,1.0
+515.35,520.37,"diciamo, i pensieri che condividerò con voi adesso. Saranno pensieri critici, nel senso",-0.046,0.026,SPEAKER_01,0.9
+520.37,525.53,"che la pedagogia dà a questa parola, quindi non è un giudizio su qualcuno, ma un modo",-0.046,0.026,SPEAKER_01,1.0
+525.53,526.91,di interrogare ciò che diamo per scopo.,-0.046,0.026,SPEAKER_01,1.0
+526.93,533.73,"Il nostro sguardo di adulti, anche il mio, che porto qui come si porta una domanda tra",-0.067,0.015,SPEAKER_01,0.879
+533.73,539.27,"persone che hanno a cuore la stessa cosa. Però vorrei cominciare da una storia, su",-0.067,0.015,SPEAKER_01,0.753
+539.27,546.47,"un autobus. Montgomery, Alabama, 2 marzo 1955. Una ragazza di 15 anni siede nella parte centrale",-0.067,0.015,SPEAKER_01,1.0
+546.47,551.61,di un autobus. Salgono passeggeri bianchi. L'autista ordina alle passeggere nere di,-0.067,0.015,SPEAKER_01,0.813
+551.61,556.69,lasciare il posto. Lei non si alza. Al poliziotto risponde che ha pagato il biglietto e che ha,-0.067,0.015,SPEAKER_01,0.927
+556.69,556.91,un diritto di risposta.,-0.067,0.015,SPEAKER_01,1.0
+556.93,562.13,"Il suo diritto costituzionale è restare seduta. Viene trascinata giù, ammanettata, arrestata,",-0.084,0.086,SPEAKER_01,0.871
+562.27,570.18,"condannata. Si chiamava Claudette Colvin. Tutti invece conosciamo Rosa Parks, che compirà",-0.084,0.086,SPEAKER_01,0.745
+570.18,576.28,"lo stesso gesto nove mesi dopo. Eppure il caso di Claudette Colvin rimase quasi sconosciuto,",-0.084,0.086,SPEAKER_01,0.915
+576.68,582.92,ma fu tra quelli che portarono la Corte Suprema degli Stati Uniti nel 1956 a confermare l'incostituzionalità,-0.084,0.086,SPEAKER_01,0.99
+582.92,588.0,della segregazione sugli autobus. È morta a gennaio quest'anno e la sua fedina penale,-0.084,0.086,SPEAKER_01,0.943
+588.0,588.42,di 15 anni è stata rinforzata. La sua fedina penale è stata rinforzata e la sua fedina penale,-0.084,0.086,SPEAKER_01,1.0
+588.42,595.08,"di 15 anni è stata cancellata solo nel 2021, 66 anni dopo. Perché non è diventata lei",-0.049,0.012,SPEAKER_01,0.911
+595.08,600.88,"il simbolo della lotta contro la segregazione? Era povera, aveva la pelle più scura di Rosa",-0.049,0.012,SPEAKER_01,0.905
+600.88,605.26,Parks e soprattutto rimase incinta poco dopo in seguito a quella che lei stessa ha definito,-0.049,0.012,SPEAKER_01,1.0
+605.26,611.76,"una violenza. Ma soprattutto era una ragazzina. Rosa Parks aveva 42 anni, Claudette ne aveva",-0.049,0.012,SPEAKER_01,0.8
+611.76,618.38,"15. E non era, si disse, la figura giusta. Le sue ragioni c'erano tutte, ma mancava,",-0.049,0.012,SPEAKER_01,0.838
+618.38,622.92,"agli occhi degli adulti, anche di quelli che lottavano dalla sua parte, la sua credibilità.",-0.047,0.029,SPEAKER_01,1.0
+624.02,630.4,La storia si dice sceglie i suoi eroi e quel giorno scelse Rosa Parks. Questa storia racconta di ciò,-0.047,0.029,SPEAKER_01,0.781
+630.4,636.18,"che vorrei dirvi oggi, che un diritto può essere riconosciuto nei principi e negato nello sguardo",-0.047,0.029,SPEAKER_01,0.865
+636.18,641.64,"e che anche chi sta dalla parte giusta può non vedere una ragazza che parla, non per cattiva",-0.047,0.029,SPEAKER_01,0.802
+641.64,646.62,"volontà ma per abitudine, perché lo sguardo degli adulti, anche il più generoso, è allenato a",-0.047,0.029,SPEAKER_01,0.958
+648.38,651.46,questa. La filosofa Miranda Fricker chiama questo,-0.126,0.043,SPEAKER_01,0.737
+651.46,656.46,"fenomeno ingiustizia epistemica, il torto che si fa a qualcuno proprio in quanto soggetto",-0.126,0.043,SPEAKER_01,0.912
+656.46,662.14,che conosce. È testimoniale quando la parola di qualcuno viene creduta meno per ciò che,-0.126,0.043,SPEAKER_01,0.905
+662.14,667.02,è quella persona e non per ciò che dice ed è ermeneutica quando a qualcuno mancano,-0.126,0.043,SPEAKER_01,0.93
+667.02,672.46,"le parole condivise per dare senso alla propria esperienza e farla riconoscere. Karen Morris,",-0.126,0.043,SPEAKER_01,0.857
+672.46,677.02,"un'altra filosofa dell'educazione, ha mostrato che questo accade in modo strutturale ai bambini",-0.126,0.043,SPEAKER_01,1.0
+677.02,678.02,e ai ragazzi.,-0.126,0.043,SPEAKER_01,0.59
+678.02,683.26,"Noi adulti, scrive, ci mettiamo dei metaforici paletti nelle orecchie per un pregiudizio su",-0.094,0.002,SPEAKER_01,0.903
+683.26,687.82,cosa sia un bambino o su che cosa sia conoscere e l'effetto è più forte quando quel bambino,-0.094,0.002,SPEAKER_01,1.0
+687.82,693.58,"è anche nero, povero, straniero, con disabilità, femmina. Quando le marginalità si intrecciano",-0.094,0.002,SPEAKER_01,0.899
+693.58,699.18,"lo sappiamo che l'ascolto si restringe. Vorrei essere chiara, non parlo di adulti distratti",-0.094,0.002,SPEAKER_01,0.855
+699.18,704.54,"o indifferenti, parlo di un'abitudine di pensiero, di una forma mentis che abbiamo respirato",-0.094,0.002,SPEAKER_01,1.0
+704.54,706.54,"tutte e tutti, io per prima.",-0.094,0.002,SPEAKER_01,0.94
+708.02,712.58,"Abitudine che non si vede. Non decidiamo di non credere ai bambini e ai ragazzi, semplicemente",-0.112,0.004,SPEAKER_01,1.0
+712.58,719.08,"spesso non ci viene in mente di farlo. Infanzia viene da infans, senza parola. Da secoli l'infanzia",-0.112,0.004,SPEAKER_01,0.903
+719.08,725.34,"è detta da altri, ma non da sé. La descriviamo, la proteggiamo, la misuriamo, certo abbiamo",-0.112,0.004,SPEAKER_01,0.891
+725.34,731.14,"imparato a darle parola, ma più raramente, dobbiamo riconoscerlo, le crediamo. Tre giorni",-0.112,0.004,SPEAKER_01,0.86
+731.14,736.08,"fa ricorreva, lo abbiamo già ricordato, l'anniversario della Convenzione ONU sui diritti dell'infanzia",-0.112,0.004,SPEAKER_01,1.0
+736.08,738.0,"e dell'adolescenza, adottata nel 1990.",-0.112,0.004,SPEAKER_01,1.0
+738.02,747.52,"Tra i diritti che riconosce, quello di partecipazione è il più difficile da garantire, perché",-0.141,0.006,SPEAKER_01,0.859
+747.52,753.28,"non si eroga, si condivide, e chiede agli adulti di cedere un po' di potere e soprattutto",-0.141,0.006,SPEAKER_01,0.851
+753.28,759.54,"di spazio, tempo e responsabilità. L'articolo 12 riconosce al fanciullo capace di discernimento",-0.141,0.006,SPEAKER_01,0.88
+759.54,764.18,"il diritto di esprimere liberamente la sua opinione su ogni questione che lo interessa,",-0.141,0.006,SPEAKER_01,1.0
+764.18,767.02,tenendo conto della sua età e del suo grado di maturità.,-0.141,0.006,SPEAKER_01,1.0
+767.02,768.02,E' una conquista.,-0.141,0.006,SPEAKER_01,0.73
+768.02,777.11,"Ma chi stabilisce chi è capace di discernimento? E quelle formule, nate sicuramente per proteggere",-0.141,0.028,SPEAKER_01,0.812
+777.11,781.93,"e grande conquista, possono, ve lo chiedo, diventare un filtro con cui decidiamo chi",-0.141,0.028,SPEAKER_01,1.0
+781.93,784.47,ascoltare e a chi credere?,-0.141,0.028,SPEAKER_01,0.685
+784.47,790.57,Nel 1952 Maria Montessori pubblicò un breve testo dal titolo Il cittadino dimenticato.,-0.141,0.028,SPEAKER_01,0.962
+790.57,796.27,"Il cittadino dimenticato era il bambino, presente in ogni città, assente da ogni decisione",-0.141,0.028,SPEAKER_01,0.942
+796.27,797.27,sulla città.,-0.141,0.028,SPEAKER_01,0.7
+797.27,799.81,"Più di 70 anni dopo, la domanda è la stessa.",-0.141,0.028,SPEAKER_01,0.894
+799.81,803.81,Che cosa vuol dire dare diritto di pensiero o di parole e di azione a chi vive l'infanzia,-0.129,0.017,SPEAKER_01,1.0
+803.81,804.81,e l'adolescenza?,-0.129,0.017,SPEAKER_01,0.96
+804.81,809.93,"Beh, vuol dire prima di tutto, e lo sappiamo bene, uno spazio e un tempo capaci di accogliere",-0.129,0.017,SPEAKER_01,0.91
+809.93,810.93,quei pensieri.,-0.129,0.017,SPEAKER_01,0.79
+810.93,815.43,"Un'idea detta e non raccolta è un'idea sprecata, ma sapete cosa è peggio?",-0.129,0.017,SPEAKER_01,0.9
+815.43,818.25,Che chi l'ha detta impara che non valeva la pena esprimerla.,-0.129,0.017,SPEAKER_01,1.0
+818.25,823.81,"Ascoltare chiede tempi lunghi, luoghi in cui si possa pensare ad alta voce, sbagliare,",-0.129,0.017,SPEAKER_01,0.833
+823.81,824.81,ripensare.,-0.129,0.017,SPEAKER_01,0.67
+824.81,829.77,La pedagogista Egle Becchi parlava già negli anni Settanta del Novecento di privatizzazione,-0.129,0.017,SPEAKER_01,0.996
+829.77,834.23,"dell'infanzia, bambini sempre più chiusi in casa e a scuola, sempre meno presenti nello",-0.137,0.0,SPEAKER_01,1.0
+834.23,835.23,spazio pubblico.,-0.137,0.0,SPEAKER_01,1.0
+835.23,839.61,"Una città che non fa posto all'infanzia nelle sue strade, nelle sue piazze, difficilmente",-0.137,0.0,SPEAKER_01,0.943
+839.61,841.65,le fa posto nelle sue decisioni.,-0.137,0.0,SPEAKER_01,0.765
+841.65,845.65,"Giovanni Maria Bertin, maestro della scuola problematicista da cui provengo, che dà il",-0.137,0.0,SPEAKER_01,0.945
+845.65,850.89,"nome al mio dipartimento, chiedeva alla pedagogia di far valere quelle istanze misconosciute.",-0.137,0.0,SPEAKER_01,1.0
+850.89,854.93,Il pensiero dei bambini e dei ragazzi è un'istanza misconosciuta?,-0.137,0.0,SPEAKER_01,0.946
+854.93,857.15,Farla valere ci chiede rigore.,-0.137,0.0,SPEAKER_01,0.784
+857.15,859.77,Sull'infanzia e l'adolescenza è facile avere opinioni.,-0.137,0.0,SPEAKER_01,1.0
+859.77,862.37,Più difficile e più necessario avere conoscenze.,-0.173,0.0,SPEAKER_01,1.0
+862.37,867.77,Per questo il nostro dipartimento può essere un punto di riferimento per la città.,-0.173,0.0,SPEAKER_01,0.807
+867.77,871.81,"Non soltanto per ciò che organizza, ma per ciò che studia, per i risultati che produce",-0.173,0.0,SPEAKER_01,0.955
+871.81,876.81,"e per i percorsi di ricerca che tiene aperti, grazie anche e insieme a questo comune.",-0.173,0.0,SPEAKER_01,1.0
+876.81,881.33,"Credere a bambini e ragazzi non è un atto di fede, è un atto di conoscenza.",-0.173,0.0,SPEAKER_01,0.843
+881.33,885.43,"E la conoscenza può orientare scelte e azioni, anche quelle di questa assemblea.",-0.173,0.0,SPEAKER_01,0.939
+885.43,888.43,"E se l'infanzia è detta da altri, che ne è dell'adolescenza?",-0.173,0.0,SPEAKER_01,0.917
+888.43,889.75,L'adolescenza è detta per sofferenza.,-0.173,0.0,SPEAKER_01,1.0
+889.75,890.75,"Per sottrazione, no?",-0.139,0.026,SPEAKER_01,1.0
+890.75,894.97,"Li chiamiamo minori, non più bambini, non ancora adulti, una definizione che è fatta",-0.139,0.026,SPEAKER_01,1.0
+894.97,895.97,di assenze.,-0.139,0.026,SPEAKER_01,0.85
+895.97,902.47,"Entrano nel discorso pubblico, quasi sempre come problema, e sono descritti e misurati,",-0.139,0.026,SPEAKER_01,0.826
+902.47,906.47,"e quando prendono la parola da soli, nelle piazze, nelle scuole, quella parola viene letta",-0.139,0.026,SPEAKER_01,1.0
+906.47,909.51,spesso come rumore o come problema di ordine pubblico.,-0.139,0.026,SPEAKER_01,0.938
+909.51,914.53,In queste settimane colleghe e colleghi pedagogisti di molte università hanno promosso un appello,-0.139,0.026,SPEAKER_01,0.95
+914.53,919.71,"che ho sottoscritto, che si chiama di sentire, partecipare ed educare, che segnala la crescente",-0.139,0.026,SPEAKER_01,0.909
+919.71,924.15,"centralità della risposta penale nelle politiche rivolte ai giovani, una centralità che si",-0.174,0.109,SPEAKER_01,0.932
+924.15,928.23,"legge anche in norme molto recenti, che voi conoscete meglio di me, e in una di queste",-0.174,0.109,SPEAKER_01,0.929
+928.23,932.15,si stabilisce che per chi ha più di quattordici anni la capacità di intendere e di volere,-0.174,0.109,SPEAKER_01,1.0
+932.15,933.91,si presume fino a prova contraria.,-0.174,0.109,SPEAKER_01,1.0
+933.91,939.29,"Da pedagogista, quindi senza entrare nel merito delle scelte di sicurezza, trovo questo punto",-0.174,0.109,SPEAKER_01,0.888
+939.29,940.29,rivelatore.,-0.174,0.109,SPEAKER_01,1.0
+940.29,944.47,"La capacità di un quattordicenne si presume quando si tratta di punirlo, molto meno forse",-0.174,0.109,SPEAKER_01,1.0
+944.47,947.43,"quando chiede spazi, parole e rappresentanza.",-0.174,0.109,SPEAKER_01,0.834
+947.43,948.95,Credibilità piena come imputato?,-0.174,0.109,SPEAKER_01,1.0
+948.95,949.55,Un po' meno.,-0.174,0.109,SPEAKER_01,1.0
+949.55,949.67,"Sì, un po' meno.",-0.174,0.109,SPEAKER_01,1.0
+949.71,951.19,"Sì, un po' meno come testimone della propria vita.",-0.098,0.001,SPEAKER_01,1.0
+951.55,955.91,"Nessuno giustifica la violenza, ovviamente, le responsabilità tutte vanno sempre accertate,",-0.098,0.001,SPEAKER_01,1.0
+956.37,961.61,"ma questo appello ci dice che chi decide in materia di istruzione, welfare, lavoro, abitazione,",-0.098,0.001,SPEAKER_01,1.0
+961.83,966.43,ambiente e governo dei territori esercita anche una responsabilità educativa.,-0.098,0.001,SPEAKER_01,1.0
+967.51,971.87,"Concludo con un nome quasi di casa in questa regione, che è Loris Malaguzzi, che nella",-0.098,0.001,SPEAKER_01,1.0
+971.87,976.59,sua poesia più conosciuta scrive che il bambino è fatto di cento linguaggi e che la scuola,-0.098,0.001,SPEAKER_01,0.987
+976.59,978.45,e la cultura gli ne rubano 99.,-0.098,0.001,SPEAKER_01,1.0
+979.05,979.63,Gli dicono.,-0.098,0.001,SPEAKER_01,1.0
+979.71,984.63,"Gli dicono di pensare senza mani, di fare senza testa, di ascoltare, di non parlare,",-0.115,0.046,SPEAKER_01,0.876
+984.71,989.39,"di capire senza allegrie, di amare, di stupirsi solo a Pasqua e a Natale.",-0.115,0.046,SPEAKER_01,1.0
+989.81,993.69,Gli dicono di scoprire il mondo che già c'è e di cento gli ne rubano 99.,-0.115,0.046,SPEAKER_01,1.0
+994.33,999.47,"Gli dicono che il gioco, il lavoro, la realtà e la fantasia, la scienza e l'immaginazione,",-0.115,0.046,SPEAKER_01,1.0
+999.65,1003.73,"il cielo e la terra, la ragione e il sogno, sono cose che non stanno insieme.",-0.115,0.046,SPEAKER_01,0.892
+1003.93,1008.36,Gli dicono insomma che il cento non è.,-0.115,0.046,SPEAKER_01,0.939
+1008.36,1012.52,"E' contro una narrazione per sottrazione, ma Malaguzzi ci consegna una narrazione per",-0.115,0.046,SPEAKER_01,0.966
+1012.52,1013.14,eccedenza.,-0.083,0.024,SPEAKER_01,1.0
+1013.38,1017.46,"Bambini, ragazze, non sono meno di quanto pensiamo, sono più di quanto siamo disposti",-0.083,0.024,SPEAKER_01,1.0
+1017.46,1018.16,ad ascoltare.,-0.083,0.024,SPEAKER_01,1.0
+1018.78,1020.16,E Bologna non parte da zero.,-0.083,0.024,SPEAKER_01,1.0
+1020.38,1024.4,"E' una città che ascolta, che in questi anni ha aperto luoghi e percorsi di partecipazione",-0.083,0.024,SPEAKER_01,1.0
+1024.4,1026.62,"per bambini, bambine, ragazze, ragazze.",-0.083,0.024,SPEAKER_01,1.0
+1027.0,1029.14,E lo ha fatto spesso insieme alla sua università.,-0.083,0.024,SPEAKER_01,1.0
+1029.64,1033.36,Il rapporto tra questa città e chi studia l'educazione è antico ed è stato fecondo.,-0.083,0.024,SPEAKER_01,1.0
+1034.02,1038.1,Ha reso i servizi educativi bolognesi un'esperienza conosciuta ben oltre i confini della città.,-0.083,0.024,SPEAKER_01,1.0
+1038.78,1040.28,Continua oggi e continuerà.,-0.083,0.024,SPEAKER_01,1.0
+1040.54,1042.5,Per questo ciò che sto per dire non è una ricchezza.,-0.083,0.024,SPEAKER_01,1.0
+1042.52,1045.82,"Non è una richiesta rivolta ad altri, ma è un invito per tutti noi che abbiamo già",-0.077,0.0,SPEAKER_01,1.0
+1045.82,1049.06,ampiamente dimostrato di avere a cuore l'infanzia e l'adolescenza.,-0.077,0.0,SPEAKER_01,1.0
+1049.46,1054.0,Perché le abitudini di mentali di cui vi ho parlato abitano anche nelle istituzioni,-0.077,0.0,SPEAKER_01,1.0
+1054.0,1058.12,migliori e si vedono meglio dove la volontà di ascoltare già c'è.,-0.077,0.0,SPEAKER_01,0.917
+1059.22,1063.38,Che cosa può fare allora continuare a fare un consiglio comunale che è già in ascolto?,-0.077,0.0,SPEAKER_01,0.995
+1064.16,1065.7,Ascoltare con conseguenze.,-0.077,0.0,SPEAKER_01,1.0
+1066.4,1071.58,"Ogni percorso di partecipazione abbia un ritorno pubblico, una consultazione senza conseguenze,",-0.077,0.0,SPEAKER_01,1.0
+1071.58,1072.5,una forma razziale.,-0.077,0.0,SPEAKER_01,1.0
+1072.52,1074.24,Finata di ingiustizia epistemica.,-0.086,0.03,SPEAKER_01,1.0
+1075.18,1079.98,"Dare spazio e tempo, luoghi gratuiti e stabili di incontro e di pensiero non legati alla",-0.086,0.03,SPEAKER_01,1.0
+1079.98,1082.88,capacità di consumo né a progetti che durano un anno.,-0.086,0.03,SPEAKER_01,1.0
+1083.8,1085.4,"Credere prima, credere anche.",-0.086,0.03,SPEAKER_01,1.0
+1085.84,1089.34,"Quando una ragazza o un ragazzo segnalano un torto, la prima risposta degli adulti sia",-0.086,0.03,SPEAKER_01,1.0
+1089.34,1091.68,"l'ascolto, non la gestione del problema.",-0.086,0.03,SPEAKER_01,0.816
+1092.54,1094.12,Per questo servono adulti formati.,-0.086,0.03,SPEAKER_01,1.0
+1094.42,1097.96,Claudette Colvin disse che quel giorno la storia l'aveva incollata al sedile.,-0.086,0.03,SPEAKER_01,1.0
+1098.48,1099.16,Aveva ragione.,-0.086,0.03,SPEAKER_01,1.0
+1099.16,1102.42,E ci sono voluti 66 anni perché è un'istituzione.,-0.086,0.03,SPEAKER_01,0.917
+1102.52,1108.58,"In questa città oggi forse ci sono molte Claudette, ragazze e ragazzi che dicono di",-0.265,0.015,SPEAKER_01,0.931
+1108.58,1111.4,"no, che hanno ragione prima che noi siamo pronti a crederci.",-0.265,0.015,SPEAKER_01,0.954
+1111.4,1113.08,Il coraggio ce l'hanno già.,-0.265,0.015,SPEAKER_01,0.792
+1113.08,1139.58,"La questione è se noi, adulti, istituzioni, questa assemblea, sapremo credere loro in tempo.",-0.265,0.015,UNATTRIBUTED,0.251
+1139.58,1147.88,"Grazie alla professoressa De Mozzi per questo preziosissimo contributo, per questa testimonianza.",-0.265,0.015,SPEAKER_02,0.888
+1147.88,1153.08,"Purtroppo, in alcuni punti, ancora presente, ne teniamo conto.",-0.265,0.015,SPEAKER_02,1.0
+1153.08,1161.6,Lo prendiamo come spunto soprattutto la richiesta di ascoltare con conseguenze.,-0.194,0.111,SPEAKER_02,0.877
+1161.6,1168.02,Saluto intanto e do il benvenuto agli studenti e alle studentesse della classe quinta A della,-0.194,0.111,SPEAKER_02,0.85
+1168.02,1169.48,scuola primaria Longhena.,-0.194,0.111,SPEAKER_02,1.0
+1169.48,1177.44,Ringrazio la polizia locale che li accompagna e che ha organizzato questa presenza.,-0.194,0.111,SPEAKER_02,0.805
+1177.44,1183.06,Ora la parola va al nostro,-0.194,0.111,SPEAKER_02,0.966
+1183.08,1184.08,sindaco.,-0.268,0.089,SPEAKER_02,1.0
+1184.08,1186.96,Prego.,-0.268,0.089,UNATTRIBUTED,0.167
+1186.96,1187.96,Grazie.,-0.268,0.089,UNATTRIBUTED,0.0
+1187.96,1188.96,Grazie presidente.,-0.268,0.089,SPEAKER_02,0.69
+1188.96,1197.02,"Anch'io saluto i bimbi e le bambine della Longhena, i loro insegnanti e accompagnatori",-0.268,0.089,SPEAKER_00,0.983
+1197.02,1198.44,e la polizia locale.,-0.268,0.089,SPEAKER_00,1.0
+1198.44,1199.9,Davvero benvenuti e benvenute.,-0.268,0.089,SPEAKER_00,1.0

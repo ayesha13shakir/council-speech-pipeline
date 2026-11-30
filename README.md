@@ -49,7 +49,14 @@ python run_pipeline.py --input meeting.mp4 --meeting-id city_YYYY-MM-DD \
     --source-url "https://official-page" --start 0 --duration 1200 --language it --translate
 ```
 
-Tests for the attribution, turn-building, indicator, distress-lexicon and export logic:
+Compare the speaker labels with an official speaker outline (when the council publishes one):
+
+```bash
+python validate_outline.py --segments output/<id>/segments_original.csv \
+    --outline official_outline.csv --clip-start <seconds> --clip-length <seconds>
+```
+
+Tests for the attribution, turn-building, indicator, distress-lexicon, validation and export logic:
 
 ```bash
 pip install pytest && pytest -q
@@ -57,20 +64,31 @@ pip install pytest && pytest -q
 
 ## Results
 
-<!-- Fill in after the first run -->
-Pilot run on a 20-minute excerpt of the [city] City Council session of [date] ([official recording](URL)):
+Pilot run on a 20-minute excerpt (00:01:10-00:21:10) of the **Bologna City Council session of 23 November 2026**, from the council's [official recording](https://www.digital4democracy.com/seduteonline/bologna/play.php?flv=BLGN_121214_142557_001_20261123) (opening of a solemn session for the International Day for the Rights of Childhood and Adolescence). Full outputs: [results/bologna_council_2026-11-23](results/bologna_council_2026-11-23).
 
 | Indicator | Value |
 |---|---|
-| Speakers identified | |
-| Speaking turns | |
-| Top-speaker share | |
-| Speaking-time HHI | |
-| Transcript coverage | |
-| Attribution rate | |
-| Low-confidence share | |
-| Distress terms per 1,000 words | |
-| Most frequent distress terms | |
+| Speakers identified | 3 |
+| Speaking turns | 8 |
+| Top-speaker share | 0.543 |
+| Speaking-time HHI | 0.406 |
+| Transcript coverage | 0.955 |
+| Attribution rate | 0.973 |
+| Low-confidence share | 0.000 |
+| Distress terms per 1,000 words | 0 (as expected for a solemn session) |
+
+### Validation against the council's official speaker outline
+
+The council publishes a list of speeches with start times and speaker names next to each recording. Each anonymous label was matched to the official speaker it overlaps most, and the time-overlap was compared ([validate_outline.py](validate_outline.py)):
+
+| Official speaker (time in excerpt) | Pipeline label | Seconds labelled consistently |
+|---|---|---|
+| President of the Council (333 s) | SPEAKER_02 | 302 |
+| Assessore (185 s) | SPEAKER_00 | 167 |
+| Invited speaker (654 s) | SPEAKER_01 | 605 |
+| Mayor (last 22 s of the excerpt) | - | 0 (assigned to SPEAKER_00 / SPEAKER_02) |
+
+**96.4% of attributed speech time** (1,075 of 1,115 s) carries a label consistent with the official outline. The main error is the Mayor's short greeting at the very end of the excerpt, which was merged with another speaker; part of the remaining difference comes from the outline's rounded start times.
 
 ## Limitations
 
@@ -78,6 +96,7 @@ Pilot run on a 20-minute excerpt of the [city] City Council session of [date] ([
 - Diarization can split one person into two labels or merge similar voices; segments with weak overlap are marked `UNATTRIBUTED` rather than guessed.
 - Whisper can make errors on names, numbers and overlapping speech; `low_confidence_share` flags the passages to check by hand.
 - The distress dictionary counts mentions, not meaning: negations and routine procedural uses are counted too.
+- Very short interventions (a few seconds) can be merged with another speaker, as with the Mayor in the pilot.
 - The pilot covers one excerpt; indicators are descriptive, not causal.
 
 ## Data and ethics

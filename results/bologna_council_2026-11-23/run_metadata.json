@@ -1,0 +1,22 @@
+{
+  "meeting_id": "bologna_council_2026-11-23",
+  "source_url": "https://www.digital4democracy.com/seduteonline/bologna/play.php?flv=BLGN_121214_142557_001_20261123",
+  "clip_start_s": 0.0,
+  "clip_duration_s": 1200.0,
+  "run_utc": "2026-11-30T20:59:09+00:00",
+  "pipeline_version": "0.1.0",
+  "whisper_model": "large-v3",
+  "diarization_model": "pyannote/speaker-diarization-3.1",
+  "transcription": {
+    "task": "transcribe",
+    "detected_language": "it",
+    "language_probability": 1
+  },
+  "translation": {
+    "task": "translate",
+    "detected_language": "it",
+    "language_probability": 1
+  },
+  "n_diarization_turns": 214,
+  "distress_lexicon": "it"
+}

@@ -32,8 +32,14 @@ def run(wav: Path, hf_token: str, model: str = DEFAULT_MODEL,
     except ImportError:
         pass
 
+    # Pass the audio in memory rather than as a file path, so pyannote does not
+    # need its own audio decoder (which can fail on some Python versions).
+    import torch
+    from .transcribe import load_wav
+    audio = {"waveform": torch.from_numpy(load_wav(wav).copy()).unsqueeze(0), "sample_rate": 16000}
+
     kwargs = {"num_speakers": num_speakers} if num_speakers else {}
-    output = pipeline(str(wav), **kwargs)
+    output = pipeline(audio, **kwargs)
     annotation = getattr(output, "speaker_diarization", output)  # 4.x vs 3.x
 
     rows = [
